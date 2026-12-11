@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-type SectionId = "about" | "skills" | "experience" | "education" | "projects" | "beyond" | "contact";
+type SectionId = "about" | "skills" | "experience" | "education" | "projects" | "beyond" | "travel" | "contact";
 
 export function Chapter({ id, index, label, children }: { id: SectionId; index: string; label: string; children: ReactNode }) {
   return (

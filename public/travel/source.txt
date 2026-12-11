@@ -1,0 +1,17 @@
+Boundaries from Natural Earth v5.1.2, public domain.
+https://www.naturalearthdata.com/about/terms-of-use/
+
+visited.json uses 1:10m Admin 0 outlines for every highlighted country.
+The features were simplified together with Mapshaper (Douglas–Peucker, 100 m,
+keep-shapes), rounded to 4 decimals, and oriented for d3-geo. Only metropolitan
+France is included in the France highlight.
+world.json is the 1:110m Admin 0 background for the SVG fallback, excluding
+Antarctica. The fallback uses visited.json for the highlights. French Guiana
+is rendered as a separate background feature (GUF).
+malaysia.json uses 1:10m Admin 1 states/provinces (ISO 3166-2 identifiers),
+filtered to the 13 states of Malaysia and rounded to 3 decimal places.
+Each boundary's code property matches its feature ID.
+https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson
+
+map-style.json adapts OpenFreeMap Dark. Styles and tiles are credited on the map.
+https://openfreemap.org/quick_start/#custom-styles

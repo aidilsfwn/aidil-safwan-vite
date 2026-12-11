@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { WorkspaceRail, CommandNavigation, Chapter, CursorGlow } from "./components";
-import { Beyond, Contact, Education, Experience, Hero, Projects, Skills } from "./layouts/sections";
+import { Beyond, Contact, Education, Experience, Hero, Projects, Skills, Travel } from "./layouts/sections";
 import { MotionProvider } from "./context/MotionContext";
 
 export default function App() {
@@ -32,7 +32,8 @@ export default function App() {
           <Chapter id="education" index="04" label="Education path"><Education /></Chapter>
           <Chapter id="projects" index="05" label="Work ledger"><Projects /></Chapter>
           <Chapter id="beyond" index="06" label="Off-duty signals"><Beyond /></Chapter>
-          <Chapter id="contact" index="07" label="Contact"><Contact /></Chapter>
+          <Chapter id="travel" index="07" label="Travel"><Travel /></Chapter>
+          <Chapter id="contact" index="08" label="Contact"><Contact /></Chapter>
         </main>
       </div>
     </MotionProvider>

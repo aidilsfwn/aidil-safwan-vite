@@ -7,6 +7,7 @@ const SECTION_IDS = [
   "education",
   "projects",
   "beyond",
+  "travel",
   "contact",
 ] as const;
 
